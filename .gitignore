@@ -1,0 +1,32 @@
+# Зависимости
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Docker
+.env
+.env.*
+!.env.example
+
+# Файлы ОС
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Логи
+logs/
+*.log
+
+# Покрытие кода
+coverage/
+.nyc_output/
+
+# Временные файлы
+*.tmp
+*.temp
